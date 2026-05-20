@@ -1,0 +1,36 @@
+services:
+  backend:
+    build: ./backend
+    container_name: mostafa-facebook-backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - backend_data:/data
+    depends_on:
+      - receiver
+
+  receiver:
+    build: ./receiver
+    container_name: mostafa-facebook-receiver
+    ports:
+      - "9000:9000"
+    env_file:
+      - .env
+    volumes:
+      - receiver_data:/data
+
+  frontend:
+    build: ./frontend
+    container_name: mostafa-facebook-gui
+    ports:
+      - "3000:3000"
+    environment:
+      - VITE_API_BASE_URL=http://localhost:8000
+    depends_on:
+      - backend
+
+volumes:
+  backend_data:
+  receiver_data:

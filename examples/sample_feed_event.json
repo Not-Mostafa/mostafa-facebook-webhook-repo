@@ -1,0 +1,21 @@
+{
+  "object": "page",
+  "entry": [
+    {
+      "id": "PAGE_ID",
+      "time": 1710000000,
+      "changes": [
+        {
+          "field": "feed",
+          "value": {
+            "item": "comment",
+            "verb": "add",
+            "post_id": "POST_ID",
+            "comment_id": "COMMENT_ID",
+            "message": "Hello from a sample comment"
+          }
+        }
+      ]
+    }
+  ]
+}

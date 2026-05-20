@@ -1,0 +1,20 @@
+{
+  "object": "page",
+  "entry": [
+    {
+      "id": "PAGE_ID",
+      "time": 1710000000,
+      "messaging": [
+        {
+          "sender": { "id": "USER_PSID" },
+          "recipient": { "id": "PAGE_ID" },
+          "timestamp": 1710000000,
+          "message": {
+            "mid": "MESSAGE_ID",
+            "text": "Hello page"
+          }
+        }
+      ]
+    }
+  ]
+}
